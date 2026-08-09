@@ -1,0 +1,37 @@
+/* ============================================================
+   Ristorante Il Tettuccio — Frascati
+   Design system (6 token brand: 2 fondi + accent + accent chiaro
+   + testo + muted) — rustico elegante, mattoni e legno
+   ============================================================ */
+:root {
+  /* Brand tokens (dal brief) */
+  --ink: #2A211A;        /* nero caldo — sfondo principale */
+  --marble: #3A2E24;     /* marrone scuro — card */
+  --gold: #B85C38;       /* terracotta mattone — accent */
+  --gold-soft: #D99A6E;  /* terracotta chiaro — accent su dark */
+  --ivory: #F4EEE4;      /* crema — testo principale / sezioni chiare */
+  --muted: #9A8B7C;      /* grigio caldo — testo secondario */
+
+  /* Toni funzionali derivati */
+  --ink-deep: #201812;
+  --gold-hover: #C96A42;
+  --green: #7FB069;
+  --text-soft: #6E6152;
+
+  /* Tipografia */
+  --font-serif: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
+  --font-sans: 'Inter', 'Segoe UI', system-ui, -apple-system, sans-serif;
+
+  /* Layout */
+  --header-h: 72px;
+  --container: 1180px;
+  --gutter: clamp(20px, 4vw, 44px);
+  --radius: 2px;
+  --section-pad: clamp(76px, 9vw, 132px);
+
+  /* Ombre e ritmo */
+  --shadow-card: 0 22px 50px rgba(15, 10, 6, 0.35);
+  --shadow-soft: 0 10px 30px rgba(15, 10, 6, 0.18);
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --speed: 0.4s;
+}
